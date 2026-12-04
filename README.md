@@ -28,6 +28,12 @@ bun run build
 
 The generated `preview.html` is intentionally ignored; edit `src/preview.html` and `src/main.ts` instead.
 
+## 致谢
+
+工作台的编辑器排布参考 carbon.now.sh（MIT）：https://carbon.now.sh ，源码 https://github.com/carbon-app/carbon 。卡片由本扩展自己绘制，不含 carbon 的代码或素材。
+
+窗口、主题与剪贴板由 MyPaste 宿主提供：https://github.com/mypaste 。
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
